@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hunch landing page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F1F2EC}
+:root{--chalk:#F1F2EC;--paper:#FAFAF6;--ink:#0E1B1A;--cob:#2A44F0;--cor:#FF6B4A;--mint:#BDE8D0;--line:#CBD0C4;--stone:#4B5754}
+.pg{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--chalk);font-size:18px;line-height:1.55;overflow:hidden}
+.pg *{box-sizing:border-box}.pg a{color:inherit;text-decoration:none}
+.h{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0}
+.mono{font-family:'DM Mono',monospace;font-weight:500}
+.lab{font-family:'DM Mono',monospace;font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border:2px solid var(--ink);border-radius:999px;font-weight:600;font-size:18px;background:var(--paper);transition:transform .15s cubic-bezier(.2,.8,.2,1),box-shadow .15s;box-shadow:0 0 0 var(--ink)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.btn.p{background:var(--ink);color:var(--paper)}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:28px}
+.pg a:focus-visible{outline:4px solid var(--cob);outline-offset:3px}
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}.d3{animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.day{aspect-ratio:1;border:2px solid var(--ink);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-weight:500;background:var(--paper);animation:flip .6s cubic-bezier(.2,.8,.2,1) both}
+.day small{font-size:11px;color:var(--stone)}
+.day.a{background:var(--cor)}.day.b{background:var(--cob);color:#fff}.day.b small{color:#fff}.day.w{background:var(--paper);border-style:dashed}
+@keyframes flip{from{opacity:0;transform:rotateX(90deg)}to{opacity:1;transform:none}}
+.bar{height:22px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);overflow:hidden}
+.fill{height:100%;background:var(--cob);transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) .5s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hist{display:flex;align-items:flex-end;gap:5px;height:140px}
+.hist i{flex:1;background:var(--line);border-radius:4px 4px 0 0;transform-origin:bottom;animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.hist i.hit{background:var(--cor)}
+@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.stamp{display:inline-block;border:3px solid var(--cob);color:var(--cob);border-radius:10px;padding:6px 14px;transform:rotate(-4deg);animation:st .5s cubic-bezier(.2,1.6,.4,1) 1.6s both}
+@keyframes st{from{opacity:0;transform:rotate(-4deg) scale(1.8)}to{opacity:1;transform:rotate(-4deg)}}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.split{display:flex;flex-wrap:wrap;gap:56px;align-items:center}
+@media(max-width:1000px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.grid4,.grid3{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.pg *{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="pg">
+
+<header><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-top:20px;padding-bottom:20px">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:10px" aria-label="Hunch home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#0E1B1A"/><path d="M9 21l5-7 4 5 7-9" stroke="#FF6B4A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="h" style="font-size:28px">Hunch</span></a>
+<nav style="display:flex;gap:26px;align-items:center;flex-wrap:wrap"><a href="#how" style="font-weight:600">How it works</a><a href="#honest" style="font-weight:600">Honest by design</a><a href="#ideas" style="font-weight:600">Ideas to test</a><a class="btn p" href="Wizard.dc.html">Start an experiment</a></nav>
+</div></header>
+
+<section class="wrap" style="padding-top:56px;padding-bottom:88px"><div class="split">
+<div style="flex:1 1 500px;min-width:0">
+<p class="lab rise" style="margin:0 0 18px;color:var(--stone)">Personal experiments · no sign-up · runs in your browser</p>
+<h1 class="h rise d1" style="font-size:clamp(46px,6.2vw,88px)">Don't guess what works for you. Test it.</h1>
+<p class="rise d2" style="font-size:22px;max-width:540px;margin:26px 0 34px">Turn a hunch into a fair two-week experiment. Hunch randomizes your days, takes a ten-second check-in each evening, then tells you honestly what it found, including when the answer is "not sure yet".</p>
+<div class="rise d3" style="display:flex;gap:16px;flex-wrap:wrap"><a class="btn p" href="Wizard.dc.html">Test a hunch</a><a class="btn" href="Verdict.dc.html">See a finished result</a></div>
+</div>
+<div style="flex:1 1 440px;min-width:0"><div class="card" style="padding:26px">
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px"><span class="h" style="font-size:22px">No phone for the first hour</span><span class="lab" style="color:var(--stone)">Focus, 1–5</span></div>
+<p style="margin:0 0 18px;color:var(--stone);font-size:16px">Your 14 days, shuffled fairly.</p>
+<div class="days" aria-label="Randomized 14 day schedule">
+<div class="day a" style="animation-delay:.2s">1<small>Phone</small></div><div class="day b" style="animation-delay:.28s">2<small>Free</small></div><div class="day b" style="animation-delay:.36s">3<small>Free</small></div><div class="day a" style="animation-delay:.44s">4<small>Phone</small></div><div class="day b" style="animation-delay:.52s">5<small>Free</small></div><div class="day a" style="animation-delay:.6s">6<small>Phone</small></div><div class="day w" style="animation-delay:.68s">7<small>Rest</small></div>
+<div class="day b" style="animation-delay:.76s">8<small>Free</small></div><div class="day a" style="animation-delay:.84s">9<small>Phone</small></div><div class="day a" style="animation-delay:.92s">10<small>Phone</small></div><div class="day b" style="animation-delay:1s">11<small>Free</small></div><div class="day b" style="animation-delay:1.08s">12<small>Free</small></div><div class="day a" style="animation-delay:1.16s">13<small>Phone</small></div><div class="day b" style="animation-delay:1.24s">14<small>Free</small></div>
+</div>
+<div style="display:flex;gap:18px;margin-top:16px;font-size:15px"><span><b style="display:inline-block;width:14px;height:14px;background:#FF6B4A;border:2px solid #0E1B1A;border-radius:4px;vertical-align:-2px"></b> Usual day</span><span><b style="display:inline-block;width:14px;height:14px;background:#2A44F0;border:2px solid #0E1B1A;border-radius:4px;vertical-align:-2px"></b> Test day</span><span>Dashed: rest day</span></div>
+</div></div>
+</div></section>
+
+<section style="background:var(--ink);color:var(--paper)"><div class="wrap" style="padding-top:22px;padding-bottom:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px"><span class="lab">Random assignment</span><span class="lab">Rest days between changes</span><span class="lab">Permutation test</span><span class="lab">Plain-language verdict</span><span class="lab">Data stays on your device</span></div></section>
+
+<section id="how" class="wrap" style="padding-top:96px;padding-bottom:96px">
+<h2 class="h" style="font-size:clamp(36px,4.4vw,60px);margin-bottom:14px">From hunch to answer in four steps.</h2>
+<p style="max-width:600px;margin:0 0 44px;color:var(--stone)">You do the living. Hunch does the experimental design and the maths.</p>
+<div class="grid4">
+<div class="card"><p class="lab" style="margin:0;color:var(--cob)">1 · Ask</p><h3 class="h" style="font-size:26px;margin:10px 0">Pick a question</h3><p style="margin:0">"Does a walk after lunch improve my afternoon energy?" Choose a template or write your own.</p></div>
+<div class="card"><p class="lab" style="margin:0;color:var(--cob)">2 · Design</p><h3 class="h" style="font-size:26px;margin:10px 0">Get a fair schedule</h3><p style="margin:0">Days are assigned at random so your mood and the weekday cannot fool you.</p></div>
+<div class="card"><p class="lab" style="margin:0;color:var(--cob)">3 · Log</p><h3 class="h" style="font-size:26px;margin:10px 0">Check in for 10 seconds</h3><p style="margin:0">One rating each evening. Missed a day? Hunch adapts and tells you what it costs.</p></div>
+<div class="card"><p class="lab" style="margin:0;color:var(--cob)">4 · Learn</p><h3 class="h" style="font-size:26px;margin:10px 0">Read your verdict</h3><p style="margin:0">A clear result, the size of the effect and how sure Hunch is. Share it as a report.</p></div>
+</div></section>
+
+<section style="background:var(--paper);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)"><div class="wrap" style="padding-top:96px;padding-bottom:96px"><div class="split">
+<div style="flex:1 1 420px;min-width:0"><p class="lab" style="color:var(--stone);margin:0 0 14px">A finished experiment</p><h2 class="h" style="font-size:clamp(34px,4vw,54px)">An honest verdict, not a hype machine.</h2><p style="margin:22px 0 0;max-width:500px">Hunch shuffles your results thousands of times to see how often chance alone would look this good. Then it tells you in one sentence, and shows you the working.</p></div>
+<div class="card" style="flex:1 1 460px;min-width:0;background:var(--chalk)">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><span class="h" style="font-size:30px">Probably helps</span><span class="stamp lab">78% sure</span></div>
+<p style="margin:10px 0 18px">On phone-free days your focus was about <b>0.6 points higher</b> (plausible range −0.1 to +1.3).</p>
+<div class="bar" role="img" aria-label="78 percent probability the effect is real"><div class="fill" style="width:78%"></div></div>
+<p class="lab" style="margin:22px 0 8px;color:var(--stone)">If chance alone: 10,000 shuffles</p>
+<div class="hist" role="img" aria-label="Histogram of shuffled results with your result in the right tail"><i style="height:10%;animation-delay:.3s"></i><i style="height:22%;animation-delay:.34s"></i><i style="height:40%;animation-delay:.38s"></i><i style="height:62%;animation-delay:.42s"></i><i style="height:85%;animation-delay:.46s"></i><i style="height:100%;animation-delay:.5s"></i><i style="height:88%;animation-delay:.54s"></i><i style="height:66%;animation-delay:.58s"></i><i style="height:44%;animation-delay:.62s"></i><i style="height:26%;animation-delay:.66s"></i><i class="hit" style="height:14%;animation-delay:.7s"></i><i class="hit" style="height:7%;animation-delay:.74s"></i></div>
+<p style="margin:10px 0 0;font-size:15px;color:var(--stone)">Orange: shuffles at least as good as your real result.</p>
+</div></div></div></section>
+
+<section id="honest" class="wrap" style="padding-top:96px;padding-bottom:96px">
+<h2 class="h" style="font-size:clamp(36px,4.4vw,60px);margin-bottom:44px">Honest by design.</h2>
+<div class="grid3">
+<div class="card" style="box-shadow:8px 8px 0 var(--cob)"><h3 class="h" style="font-size:28px;margin:0 0 10px">"Not sure" is an answer</h3><p style="margin:0">If 14 days is too few, Hunch says so and tells you how many more days would settle it.</p></div>
+<div class="card" style="box-shadow:8px 8px 0 var(--cor)"><h3 class="h" style="font-size:28px;margin:0 0 10px">Show the working</h3><p style="margin:0">Every verdict links to a "How we know" page with the data, method and limits.</p></div>
+<div class="card" style="box-shadow:8px 8px 0 var(--mint)"><h3 class="h" style="font-size:28px;margin:0 0 10px">Yours alone</h3><p style="margin:0">No account and no server. Your logs live on your device. Export them any time.</p></div>
+</div></section>
+
+<section id="ideas" style="background:var(--paper);border-top:2px solid var(--ink)"><div class="wrap" style="padding-top:88px;padding-bottom:88px">
+<h2 class="h" style="font-size:clamp(34px,4vw,52px);margin-bottom:34px">Ten hunches to start with.</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<span class="btn" style="min-height:46px;font-size:16px">Coffee cutoff at noon</span><span class="btn" style="min-height:46px;font-size:16px">Phone-free first hour</span><span class="btn" style="min-height:46px;font-size:16px">Walk after lunch</span><span class="btn" style="min-height:46px;font-size:16px">25-minute study blocks</span><span class="btn" style="min-height:46px;font-size:16px">Screens off at 10 pm</span><span class="btn" style="min-height:46px;font-size:16px">Music while working</span><span class="btn" style="min-height:46px;font-size:16px">Cold water in the morning</span><span class="btn" style="min-height:46px;font-size:16px">Plan tomorrow tonight</span><span class="btn" style="min-height:46px;font-size:16px">Stretch before bed</span><span class="btn" style="min-height:46px;font-size:16px">Write your own</span>
+</div></div></section>
+
+<section style="background:var(--cob);color:#fff;border-top:2px solid var(--ink)"><div class="wrap" style="padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<h2 class="h" style="font-size:clamp(34px,4.4vw,58px);max-width:700px">What's one thing you've always wondered about yourself?</h2>
+<a class="btn" href="Wizard.dc.html" style="color:var(--ink)">Start an experiment</a></div></section>
+
+<footer class="wrap" style="padding-top:28px;padding-bottom:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:var(--stone);font-size:15px"><span>Hunch · IdeaLab Hacks 2026</span><span>Not medical advice. Results describe your own data only.</span></footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

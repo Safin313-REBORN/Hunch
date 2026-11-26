@@ -1,0 +1,125 @@
+.chk-shell {
+  min-height: 100vh;
+  background: var(--chalk);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 36px;
+}
+
+.chk-topbar {
+  width: 100%;
+  max-width: 960px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 20px;
+}
+
+.chk-phone {
+  width: 100%;
+  max-width: 430px;
+  padding: 12px 18px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chk-card {
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.chk-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.chk-dot {
+  flex: 1;
+  min-width: 0;
+  height: 14px;
+  padding: 0;
+  border-radius: 5px;
+  border: 2px solid var(--ink);
+  background: #fff;
+  cursor: pointer;
+}
+
+.chk-dot.a {
+  background: var(--cor);
+}
+
+.chk-dot.b {
+  background: var(--cob);
+}
+
+.chk-dot.w {
+  border-style: dashed;
+  background: var(--chalk);
+}
+
+.chk-dot.cur {
+  box-shadow: 0 3px 0 var(--ink);
+  transform: translateY(-2px);
+}
+
+.chk-sc {
+  display: grid;
+  gap: 8px;
+}
+
+.chk-sc button {
+  min-height: 64px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  background: #fff;
+  font: 500 24px 'DM Mono', monospace;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.chk-sc button.on {
+  background: var(--cob);
+  color: #fff;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.chk-note-input {
+  width: 100%;
+  font: 400 17px 'Instrument Sans', sans-serif;
+  padding: 12px 14px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--chalk);
+  color: var(--ink);
+}
+
+.chk-submit {
+  min-height: 56px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font: 600 18px 'Instrument Sans', sans-serif;
+  cursor: pointer;
+}
+
+.chk-submit:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.chk-reminder {
+  display: flex;
+  justify-content: center;
+  padding-top: 4px;
+}
+
+.chk-pop {
+  animation: pop 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}

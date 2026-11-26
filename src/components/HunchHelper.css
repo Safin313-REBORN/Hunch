@@ -1,0 +1,130 @@
+.hh-root {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.hh-fab {
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.hh-panel {
+  width: min(380px, calc(100vw - 36px));
+  max-height: min(540px, calc(100vh - 100px));
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 6px 6px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hh-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  border-bottom: 2px solid var(--ink);
+  background: var(--chalk);
+}
+
+.hh-close {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.hh-ctx {
+  padding: 8px 16px;
+  font-size: 13px;
+  border-bottom: 2px solid var(--line);
+  background: var(--mint);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hh-log {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hh-msg {
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: 2px solid var(--ink);
+  font-size: 15px;
+  line-height: 1.45;
+  max-width: 90%;
+}
+
+.hh-msg.helper {
+  align-self: flex-start;
+  background: var(--chalk);
+}
+
+.hh-msg.user {
+  align-self: flex-end;
+  background: var(--cob);
+  color: #fff;
+}
+
+.hh-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 16px;
+  border-top: 2px solid var(--line);
+  background: var(--chalk);
+}
+
+.hh-chip {
+  min-height: 36px;
+  padding: 4px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hh-chip:hover {
+  background: var(--mint);
+}
+
+.hh-form {
+  display: flex;
+  gap: 8px;
+  padding: 10px 14px;
+  border-top: 2px solid var(--ink);
+  background: var(--paper);
+}
+
+.hh-input {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  padding: 10px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  background: var(--chalk);
+  color: var(--ink);
+}

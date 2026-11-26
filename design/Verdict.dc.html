@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hunch verdict and report</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Instrument+Sans:wght@400;500;600&family=DM+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F1F2EC}
+:root{--chalk:#F1F2EC;--paper:#FAFAF6;--ink:#0E1B1A;--cob:#2A44F0;--cor:#FF6B4A;--mint:#BDE8D0;--line:#CBD0C4;--stone:#4B5754}
+.app{width:1440px;height:1000px;display:flex;flex-direction:column;font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:var(--chalk);font-size:18px;line-height:1.5;overflow:hidden}
+.app *{box-sizing:border-box}.app a{color:inherit;text-decoration:none}
+.h{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.02em;margin:0}
+.mono{font-family:'DM Mono',monospace;font-weight:500}
+.lab{font-family:'DM Mono',monospace;font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.top{height:76px;flex:0 0 76px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:2px solid var(--ink)}
+.main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:32px;padding:32px 48px;min-height:0}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;padding:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:2px solid var(--ink);border-radius:999px;font:600 17px 'Instrument Sans',sans-serif;background:var(--paper);color:var(--ink);transition:transform .15s cubic-bezier(.2,.8,.2,1),box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}.btn.p{background:var(--ink);color:var(--paper)}
+.bar{height:22px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);overflow:hidden}
+.fill{height:100%;background:var(--cob);transform-origin:left;animation:grow 1.4s cubic-bezier(.2,.8,.2,1) .5s both}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hist{display:flex;align-items:flex-end;gap:5px;height:150px}
+.hist i{flex:1;background:var(--line);border-radius:4px 4px 0 0;transform-origin:bottom;animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.hist i.hit{background:var(--cor)}
+@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.stamp{display:inline-block;border:3px solid var(--cob);color:var(--cob);border-radius:10px;padding:6px 14px;transform:rotate(-4deg);animation:st .5s cubic-bezier(.2,1.6,.4,1) 1.2s both}
+@keyframes st{from{opacity:0;transform:rotate(-4deg) scale(1.8)}to{opacity:1;transform:rotate(-4deg)}}
+.rise{animation:rise .6s cubic-bezier(.2,.8,.2,1) both}.d1{animation-delay:.12s}.d2{animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.row{display:flex;justify-content:space-between;align-items:center;min-height:46px;border-top:2px solid var(--line);gap:12px}
+.pt{height:44px;display:flex;align-items:center;gap:6px}
+.app a:focus-visible{outline:4px solid var(--cob);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.app *{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+<div class="app">
+<header class="top">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:10px" aria-label="Hunch home"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#0E1B1A"/><path d="M9 21l5-7 4 5 7-9" stroke="#FF6B4A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="h" style="font-size:28px">Hunch</span></a>
+<div style="display:flex;gap:12px"><a class="btn" href="Wizard.dc.html">Run another experiment</a><a class="btn p" href="Verdict.dc.html">Share report</a></div>
+</header>
+<div class="main">
+<section>
+<p class="lab rise" style="margin:0 0 12px;color:var(--stone)">Experiment complete · 14 days · 13 check-ins</p>
+<h1 class="h rise d1" style="font-size:52px;max-width:780px">Does a phone-free first hour improve my focus?</h1>
+<div class="card rise d2" style="margin-top:26px">
+<div style="display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap"><span class="h" style="font-size:44px">Probably helps</span><span class="stamp lab">78% sure</span></div>
+<p style="margin:12px 0 20px;font-size:21px;max-width:720px">On phone-free days your focus rating was about <b>0.6 points higher</b> (4.1 versus 3.5). It is a modest effect and 13 days is a short test, so treat this as a good lead, not a proven fact.</p>
+<div class="bar" role="img" aria-label="78 percent probability the effect is real"><div class="fill" style="width:78%"></div></div>
+<div style="display:flex;justify-content:space-between;margin-top:6px"><span class="lab" style="color:var(--stone)">Not sure</span><span class="lab" style="color:var(--stone)">Very likely real</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px">
+<div class="card"><p class="lab" style="margin:0 0 10px;color:var(--stone)">If chance alone · 10,000 shuffles</p>
+<div class="hist" role="img" aria-label="Histogram of shuffled results; your result sits in the right tail"><i style="height:10%;animation-delay:.3s"></i><i style="height:22%;animation-delay:.34s"></i><i style="height:40%;animation-delay:.38s"></i><i style="height:62%;animation-delay:.42s"></i><i style="height:85%;animation-delay:.46s"></i><i style="height:100%;animation-delay:.5s"></i><i style="height:88%;animation-delay:.54s"></i><i style="height:66%;animation-delay:.58s"></i><i style="height:44%;animation-delay:.62s"></i><i style="height:26%;animation-delay:.66s"></i><i class="hit" style="height:14%;animation-delay:.7s"></i><i class="hit" style="height:7%;animation-delay:.74s"></i></div>
+<p style="margin:10px 0 0;font-size:15px;color:var(--stone)">Orange: shuffles as good as your real result (about 1 in 9).</p></div>
+<div class="card"><p class="lab" style="margin:0 0 6px;color:var(--stone)">Plausible size of the effect</p>
+<svg viewBox="0 0 360 120" style="width:100%;height:120px" role="img" aria-label="Effect range from minus 0.1 to plus 1.3, best guess 0.6"><path d="M20 70H340" stroke="#CBD0C4" stroke-width="3"/><path d="M110 70H340" stroke="none"/><rect x="108" y="56" width="190" height="28" rx="14" fill="#BDE8D0" stroke="#0E1B1A" stroke-width="2"/><circle cx="196" cy="70" r="11" fill="#2A44F0" stroke="#0E1B1A" stroke-width="2"/><path d="M92 20V110" stroke="#0E1B1A" stroke-width="2" stroke-dasharray="5 5"/><text x="92" y="14" text-anchor="middle" font-family="DM Mono" font-size="12" fill="#0E1B1A">no effect</text></svg>
+<p style="margin:0;font-size:15px;color:var(--stone)">Best guess +0.6. Range −0.1 to +1.3.</p></div>
+</div>
+</section>
+
+<aside style="display:flex;flex-direction:column;gap:22px">
+<div class="card rise d1"><h2 class="h" style="font-size:26px;margin-bottom:10px">The numbers</h2>
+<div class="row"><span>Test days (phone-free)</span><span class="mono">6 days · avg 4.1</span></div>
+<div class="row"><span>Usual days</span><span class="mono">7 days · avg 3.5</span></div>
+<div class="row"><span>Difference</span><span class="mono">+0.6</span></div>
+<div class="row"><span>Rest or missed</span><span class="mono">1 day</span></div></div>
+<div class="card rise d2" style="background:var(--mint)"><h2 class="h" style="font-size:26px;margin-bottom:10px">What would settle it</h2>
+<p style="margin:0">Seven more days would likely push the answer past 90% sure or back toward "no effect". Want Hunch to schedule them?</p>
+<div style="margin-top:16px"><a class="btn p" href="Wizard.dc.html">Extend by 7 days</a></div></div>
+<div class="card rise d2"><h2 class="h" style="font-size:24px;margin-bottom:10px">What I learned</h2>
+<p style="margin:0;color:var(--stone)">Your own note goes here: "Mornings felt calmer, but poor sleep days were noisy."</p></div>
+<p style="margin:0;font-size:14px;color:var(--stone)">Results describe your own data only. Not medical advice.</p>
+</aside>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Hunch
+
+> Client-side n-of-1 personal habit experiment web app. Runs 100% in the browser with no accounts, no server, and no tracking.
+
+## Routes
+- `/`: Overview, 14-day schedule preview, demo verdict, and Ten Hunches starter templates.
+- `/wizard`: 4-step experiment builder with seeded random assignment and optional washout rest days.
+- `/checkin`: Mobile-first daily rating logger with 64px targets and editable history.
+- `/verdict`: 10,000-shuffle permutation test, 5,000-resample bootstrap 95% interval, 7-day extension, and CSV/JSON/Print export.
+- `/experiments`: Local experiment manager stored in `localStorage`.
+- `/how-we-know`: Plain-language statistical methodology, formulas, limits, and FAQ.
+- `/privacy`: Privacy policy (`localStorage` only, zero tracking).
+- `/terms`: Terms of use (not medical advice).
