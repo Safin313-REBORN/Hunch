@@ -2,6 +2,8 @@
 
 **Don't guess what works for you. Test it.**
 
+**Live Demo:** [https://hunch-six-sand.vercel.app](https://hunch-six-sand.vercel.app)
+
 Hunch is a client-side web app that helps anyone run a fair personal experiment (an n-of-1 trial) on a daily habit and get an honest, plain-language verdict — including when the honest answer is *"Not sure yet"*.
 
 > Not medical advice. Results describe your own data only.
